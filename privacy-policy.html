@@ -81,7 +81,7 @@ footer{border-top:2px solid var(--rule);padding-top:1.5rem;color:var(--muted);fo
     <div class="meta">
       <span>Sycamore Hill Studios</span>
       <span>&middot;</span>
-      <span>Effective <b>3 November 2026</b> (app version 1.3)</span>
+      <span>Effective <b>19 November 2026</b> (app version 1.4)</span>
     </div>
   </header>
 
@@ -115,9 +115,11 @@ footer{border-top:2px solid var(--rule);padding-top:1.5rem;color:var(--muted);fo
   <section>
     <h2>Optional reward videos (Google AdMob)</h2>
     <p>
-      In the shop, players can choose to watch a short video ad to get gems. There are no ads
-      during gameplay, no banners and no pop-up ads, and no ad is ever needed to play. The app
-      starts Google's ad service only when the shop is opened.
+      Players can choose to watch a short video ad in two places: in the shop, to get gems, and
+      on the screen after clearing a course, to double the coins that course paid. Both ask first
+      and are limited to 5 videos a day in total. There are no ads during gameplay, no banners and
+      no pop-up ads, and no ad is ever needed to play. The app starts Google's ad service only
+      when the shop or the course list is opened, so that a video can be ready when a course ends.
     </p>
     <p>Because children play Obby Rush, every ad request is set up for a child-directed service:</p>
     <ul>
@@ -152,13 +154,34 @@ footer{border-top:2px solid var(--rule);padding-top:1.5rem;color:var(--muted);fo
   </section>
 
   <section>
+    <h2>Reminders (optional)</h2>
+    <p>
+      If a player switches reminders on (the game asks once, after the first cleared course or
+      daily reward, and Settings has an on/off switch), the game schedules a few notifications on
+      the device itself, for example when the daily reward is ready or a new Daily Challenge course
+      is up: at most 2 a day and never between 22:00 and 09:00. They are created on the phone; no
+      data is sent to us or to anyone else. Opening the game cancels any that are pending.
+    </p>
+  </section>
+
+  <section>
+    <h2>Rating window (Google Play)</h2>
+    <p>
+      Now and then, after a player clears a course, the game may ask Google Play to show its
+      standard rating window (a few times ever at most, never in the first session and never right
+      after a video or a purchase). Google Play decides whether it appears and handles any rating
+      under its own policies; we never see who rated, and nothing is given for rating.
+    </p>
+  </section>
+
+  <section>
     <h2>Children</h2>
     <p>
       Obby Rush is designed to be suitable for children. We do not knowingly collect, use or
       disclose personal information from children, and there is no way for players to share
       information, contact each other or create content. The only third parties the app talks
-      to are Google AdMob (when the shop is opened, configured as described above) and Google
-      Play (for purchases). Parents who prefer no ad requests at all can keep the device offline
+      to are Google AdMob (once the shop or the course list is opened, configured as described
+      above) and Google Play (for purchases and the optional rating window). Parents who prefer no ad requests at all can keep the device offline
       while playing; the game works fully offline. To ask about, review or delete information, email us at the
       address above. We hold no personal information about any player, so there is nothing for
       us to delete beyond what uninstalling the app removes.
@@ -170,7 +193,7 @@ footer{border-top:2px solid var(--rule);padding-top:1.5rem;color:var(--muted);fo
     <table>
       <tr><th>Data</th><th>Who receives it</th><th>Why</th></tr>
       <tr><td>Game progress and settings</td><td>Nobody (stays on the device)</td><td>Saving your game</td></tr>
-      <tr><td>IP address / approximate location, ad interactions, diagnostics, app-set ID</td><td>Google (AdMob), once the shop has been opened</td><td>Showing optional reward videos, ad measurement and fraud prevention; no personalized ads</td></tr>
+      <tr><td>IP address / approximate location, ad interactions, diagnostics, app-set ID</td><td>Google (AdMob), once the shop or the course list has been opened</td><td>Showing optional reward videos, ad measurement and fraud prevention; no personalized ads</td></tr>
       <tr><td>Purchase details</td><td>Google Play</td><td>Processing optional gem packs</td></tr>
       <tr><td>Advertising ID</td><td>Nobody (the app has no access to it)</td><td>&mdash;</td></tr>
     </table>
@@ -180,7 +203,8 @@ footer{border-top:2px solid var(--rule);padding-top:1.5rem;color:var(--muted);fo
     <h2>Permissions</h2>
     <p>
       The app uses internet access (for reward videos and Google Play) and the Google Play
-      billing permission. It does not request location, camera, microphone, contacts, storage
+      billing permission, and asks for permission to show notifications only if the player turns
+      reminders on. It does not request location, camera, microphone, contacts, storage
       or any other sensitive permission, and it explicitly removes the advertising ID permission.
     </p>
   </section>
